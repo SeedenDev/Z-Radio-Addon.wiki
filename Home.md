@@ -1,3 +1,7 @@
+TEMP WIKI !
+
+Énorme merci à [Protoxy](https://github.com/Protoxy22/Z-Radio-Addon) pour sa Pull Request rajoutant un effet sonore lorsque l'on parle sur une radio, c'était vraiment quelque chose qui manquait alors encore merci à lui !
+
 __Z-Radio est un addon ajoutant un simple item : une radio !__
 
 - En faisant clic-droit sur cette radio, un GUI s'ouvre dans lequel il est possible **d'entrer une fréquence radio de 1 à 1000**, de s'y connecter ou déconnecter, mais aussi de **modifier le volume de la radio** lorsque vous écouterez des joueurs à travers cette dernière.
